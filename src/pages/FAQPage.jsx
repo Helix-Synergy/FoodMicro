@@ -17,7 +17,7 @@ export const faqData = [
   {
     question: "When and where will Food Microbiome 2027 take place?",
     answer:
-      "Food Microbiome 2027 will be held on Apr 26–27, 2027, in Barcelona, Spain.",
+      "Food Microbiome 2027 will be held on April 26–27, 2027, in Barcelona, Spain",
   },
   {
     question: "What are the highlights of Food Microbiome 2027?",
